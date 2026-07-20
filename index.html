@@ -38,7 +38,17 @@
 
       <nav class="main-nav">
         <a href="#" class="logo">Mediplus</a>
-        <ul class="nav-links">
+        <button
+          class="navbar-toggler"
+          type="button"
+          aria-controls="navbarNavLinks"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+          <span class="menu">MENU</span>
+        </button>
+        <ul class="nav-links" id="navbarNavLinks">
           <li><a href="#">Home</a></li>
           <li><a href="#">About</a></li>
           <li><a href="#">Department</a></li>
@@ -547,32 +557,22 @@
 
           <ul>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Neurology</a
-              >
+              <a href="#">Neurology</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Ophthalmology</a
-              >
+              <a href="#">Ophthalmology</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Nuclear Magnetic</a
-              >
+              <a href="#">Nuclear Magnetic</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Surgical</a
-              >
+              <a href="#">Surgical</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Cardiology</a
-              >
+              <a href="#">Cardiology</a>
             </li>
             <li>
-              <a href="#"><i class="fas fa-long-arrow-alt-right"></i> Dental</a>
+              <a href="#">Dental</a>
             </li>
           </ul>
         </div>
@@ -582,33 +582,25 @@
 
           <ul>
             <li>
-              <a href="#"><i class="fas fa-long-arrow-alt-right"></i> Home</a>
+              <a href="#">Home</a>
             </li>
             <li>
-              <a href="#"><i class="fas fa-long-arrow-alt-right"></i> About</a>
+              <a href="#">About</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Departments</a
-              >
+              <a href="#">Departments</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Doctors</a
-              >
+              <a href="#">Doctors</a>
             </li>
             <li>
-              <a href="#"><i class="fas fa-long-arrow-alt-right"></i> Blog</a>
+              <a href="#">Blog</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Pricing</a
-              >
+              <a href="#">Pricing</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Contact</a
-              >
+              <a href="#">Contact</a>
             </li>
           </ul>
         </div>
@@ -618,26 +610,16 @@
 
           <ul>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Emergency
-                Services</a
-              >
+              <a href="#">Emergency Services</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Qualified
-                Doctors</a
-              >
+              <a href="#">Qualified Doctors</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> Outdoor Checkup</a
-              >
+              <a href="#">Outdoor Checkup</a>
             </li>
             <li>
-              <a href="#"
-                ><i class="fas fa-long-arrow-alt-right"></i> 24 Hours Service</a
-              >
+              <a href="#">24 Hours Service</a>
             </li>
           </ul>
         </div>
@@ -664,5 +646,57 @@
         </p>
       </div>
     </footer>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var toggler = document.querySelector(".navbar-toggler");
+        var navLinks = document.querySelector(".nav-links");
+
+        if (!toggler || !navLinks) return;
+
+        function openMenu() {
+          navLinks.classList.add("show");
+          toggler.setAttribute("aria-expanded", "true");
+        }
+
+        function closeMenu() {
+          navLinks.classList.remove("show");
+          toggler.setAttribute("aria-expanded", "false");
+        }
+
+        function toggleMenu() {
+          var isOpen = navLinks.classList.contains("show");
+          if (isOpen) {
+            closeMenu();
+          } else {
+            openMenu();
+          }
+        }
+
+        toggler.addEventListener("click", toggleMenu);
+
+        // Close the menu after a link (or the appointment button) is tapped
+        navLinks.querySelectorAll("a, button").forEach(function (el) {
+          el.addEventListener("click", closeMenu);
+        });
+
+        // Close the menu if the user clicks/taps outside of it
+        document.addEventListener("click", function (event) {
+          var isClickInsideNav =
+            navLinks.contains(event.target) || toggler.contains(event.target);
+          if (!isClickInsideNav) {
+            closeMenu();
+          }
+        });
+
+        // If the viewport is resized back up past the tablet breakpoint,
+        // make sure the mobile menu doesn't stay stuck open/hidden weirdly
+        var mq = window.matchMedia("(min-width: 62em)");
+        mq.addEventListener("change", function (e) {
+          if (e.matches) {
+            closeMenu();
+          }
+        });
+      });
+    </script>
   </body>
 </html>
