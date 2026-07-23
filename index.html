@@ -18,26 +18,27 @@
   </head>
 
   <body>
-    <!-- ================= MAIN ================= -->
+    <!-- ================= HERO ================= -->
     <header class="main-section">
-      <div class="top-nav">
+      <nav class="top-nav">
         <div class="contact-info">
           <a href="tel:+1235235580"
             ><i class="fas fa-phone-alt"></i>+1235 2355 80</a
           >
         </div>
         <div class="contact-info">
-          <a href="mailto:info@mediplus.com"
-            ><i class="fas fa-envelope"></i>info@mediplus.com</a
+          <a href="mailto:youremail@devsinc.com"
+            ><i class="fas fa-paper-plane"></i>youremail@devsinc.com</a
           >
         </div>
         <div class="auth-links">
           <a href="#">SIGN UP | SIGN IN</a>
         </div>
-      </div>
+      </nav>
 
       <nav class="main-nav">
         <a href="#" class="logo">Mediplus</a>
+
         <button
           class="navbar-toggler"
           type="button"
@@ -48,30 +49,33 @@
           <span class="navbar-toggler-icon"></span>
           <span class="menu">MENU</span>
         </button>
-        <ul class="nav-links" id="navbarNavLinks">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Department</a></li>
-          <li><a href="#">Doctors</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">Contact</a></li>
-          <li>
-            <button type="button" class="btn-appointment-nav">
-              Appointment
-            </button>
-          </li>
-        </ul>
+
+        <div class="nav-wrapper">
+          <ul class="nav-links" id="navbarNavLinks">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Department</a></li>
+            <li><a href="#">Doctors</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+            <li>
+              <button class="btn-appointment-nav">Appointment</button>
+            </li>
+          </ul>
+        </div>
       </nav>
 
-      <div class="hero-content">
-        <h5>WELCOME TO MEDIPLUS</h5>
-        <h1>We are here for your Care</h1>
-        <p>
-          Far far away, behind the world mountains, far from the countries
-          Vokalia and Consonantia, there live the blind texts. Separated they
-          live in Bookmarksgrove.
-        </p>
-        <button class="btn-main">Make an appointment</button>
+      <div class="hero-row">
+        <div class="hero-content">
+          <h6>WELCOME TO MEDIPLUS</h6>
+          <h1>We are here for your Care</h1>
+          <p>
+            Far far away, behind the world mountains, far from the countries
+            Vokalia and Consonantia, there live the blind texts. Separated they
+            live in Bookmarksgrove.
+          </p>
+          <button class="btn-main">Make an appointment</button>
+        </div>
       </div>
     </header>
 
@@ -101,22 +105,24 @@
               into your mouth.
             </p>
 
-            <div class="about-actions">
-              <button class="btn-main-action">Make an appointment</button>
-              <button class="btn-secondary-action">Contact us</button>
-            </div>
+            <button class="btn-main-action">Make an appointment</button>
+            <button class="btn-secondary-action">Contact us</button>
           </div>
         </div>
       </section>
 
       <!-- ================= SEARCH ================= -->
-      <section class="search-section">
-        <h1 class="search-heading">Your Health is Our Priority</h1>
-        <p class="search-content">
-          We can manage your dream building A small river named Duden flows by
-          their place
-        </p>
-        <button type="button" class="btn-search">Search places</button>
+      <section class="search-wrapper">
+        <div class="search-section">
+          <h1 class="search-heading">Your Health is Our Priority</h1>
+
+          <p class="search-content">
+            We can manage your dream building A small river named Duden flows by
+            their place
+          </p>
+
+          <button class="btn-search">Search places</button>
+        </div>
       </section>
 
       <!-- ================= DOCTORS ================= -->
@@ -145,7 +151,7 @@
                 I am an ambitious workaholic, but apart from that, pretty simple
                 person.
               </p>
-              <button class="btn-book">Book Now</button>
+              <button class="btn-book">Book now</button>
             </div>
 
             <div class="doctor-card">
@@ -160,7 +166,7 @@
                 I am an ambitious workaholic, but apart from that, pretty simple
                 person.
               </p>
-              <button class="btn-book">Book Now</button>
+              <button class="btn-book">Book now</button>
             </div>
 
             <div class="doctor-card">
@@ -175,7 +181,7 @@
                 I am an ambitious workaholic, but apart from that, pretty simple
                 person.
               </p>
-              <button class="btn-book">Book Now</button>
+              <button class="btn-book">Book now</button>
             </div>
 
             <div class="doctor-card">
@@ -190,7 +196,7 @@
                 I am an ambitious workaholic, but apart from that, pretty simple
                 person.
               </p>
-              <button class="btn-book">Book Now</button>
+              <button class="btn-book">Book now</button>
             </div>
           </div>
         </div>
@@ -199,14 +205,16 @@
       <!-- ================= FUN FACTS ================= -->
       <section class="fun-facts">
         <div class="fun-facts-container">
+          <!-- Left Column -->
           <div class="fun-facts-left">
-            <h6>FUN FACTS</h6>
-
-            <h2>Over 5,100 patients trust us</h2>
-
-            <button class="btn-contact">Make an appointment</button>
+            <div class="fun-facts-content">
+              <h6>FUN FACTS</h6>
+              <h2>Over 5,100 patients trust us</h2>
+              <button class="btn-contact">Make an appointment</button>
+            </div>
           </div>
 
+          <!-- Right Column -->
           <div class="fun-facts-right">
             <div class="fact-box">
               <h2>30</h2>
@@ -234,7 +242,7 @@
       <!-- ================= UPDATES ================= -->
       <section class="latest-updates">
         <div class="latest-updates-container">
-          <div class="section-heading">
+          <div class="updates-section-heading">
             <h2>Gets Every Single Updates Here</h2>
             <p>
               Far far away, behind the word mountains, far from the countries
@@ -365,74 +373,83 @@
         <div class="testimonials-container">
           <div class="section-heading">
             <h6>READ TESTIMONIALS</h6>
-            <h2>Our Patient Says</h2>
+            <h1>Our Patient Says</h1>
           </div>
 
           <div class="testimonial-cards">
-            <div class="testimonial-card">
-              <div class="patient-image-wrapper">
-                <img
-                  src="/images/img (13).jpeg"
-                  alt="Patient"
-                  class="patient-image"
-                />
-                <div class="quote-icon">
-                  <i class="fas fa-quote-left"></i>
+            <div class="testimonial-wrapper">
+              <div class="testimonial-card">
+                <div class="patient-image-wrapper">
+                  <img
+                    src="/images/img (13).jpeg"
+                    alt="Patient"
+                    class="patient-image"
+                  />
+
+                  <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                  </div>
                 </div>
+
+                <p>
+                  Far far away, behind the world mountains, far from the
+                  countries Vokalia and Consonantia, there live the blind texts.
+                </p>
+
+                <h4>Jeff Freshman</h4>
+
+                <span>PATIENT</span>
               </div>
-
-              <p>
-                Far far away, behind the world mountains, far from the countries
-                Vokalia and Consonantia, there live the blind texts.
-              </p>
-
-              <h4>Jeff Freshman</h4>
-
-              <span>PATIENT</span>
             </div>
 
-            <div class="testimonial-card">
-              <div class="patient-image-wrapper">
-                <img
-                  src="/images/img (13).jpeg"
-                  alt="Patient"
-                  class="patient-image"
-                />
-                <div class="quote-icon">
-                  <i class="fas fa-quote-left"></i>
+            <div class="testimonial-wrapper">
+              <div class="testimonial-card">
+                <div class="patient-image-wrapper">
+                  <img
+                    src="/images/img (13).jpeg"
+                    alt="Patient"
+                    class="patient-image"
+                  />
+
+                  <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                  </div>
                 </div>
+
+                <p>
+                  Far far away, behind the world mountains, far from the
+                  countries Vokalia and Consonantia, there live the blind texts.
+                </p>
+
+                <h4>Jeff Freshman</h4>
+
+                <span>PATIENT</span>
               </div>
-
-              <p>
-                Far far away, behind the world mountains, far from the countries
-                Vokalia and Consonantia, there live the blind texts.
-              </p>
-
-              <h4>Jeff Freshman</h4>
-
-              <span>PATIENT</span>
             </div>
 
-            <div class="testimonial-card">
-              <div class="patient-image-wrapper">
-                <img
-                  src="/images/img (13).jpeg"
-                  alt="Patient"
-                  class="patient-image"
-                />
-                <div class="quote-icon">
-                  <i class="fas fa-quote-left"></i>
+            <div class="testimonial-wrapper">
+              <div class="testimonial-card">
+                <div class="patient-image-wrapper">
+                  <img
+                    src="/images/img (13).jpeg"
+                    alt="Patient"
+                    class="patient-image"
+                  />
+
+                  <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                  </div>
                 </div>
+
+                <p>
+                  Far far away, behind the world mountains, far from the
+                  countries Vokalia and Consonantia, there live the blind texts.
+                </p>
+
+                <h4>Jeff Freshman</h4>
+
+                <span>PATIENT</span>
               </div>
-
-              <p>
-                Far far away, behind the world mountains, far from the countries
-                Vokalia and Consonantia, there live the blind texts.
-              </p>
-
-              <h4>Jeff Freshman</h4>
-
-              <span>PATIENT</span>
             </div>
           </div>
 
@@ -447,17 +464,16 @@
       </section>
 
       <!-- ================= CONTACT ================= -->
-      <section class="contact-section">
-        <div class="contact-container">
-          <div class="section-heading">
-            <h2>Contact Us</h2>
-            <p>
-              Far far away, behind the word mountains, far from the countries
-              Vokalia and Consonantia.
-            </p>
-          </div>
+      <div class="contact-container">
+        <h1>Contact Us</h1>
 
-          <div class="contact-cards">
+        <p class="contact-description">
+          Far far away, behind the word mountains, far from the countries
+          Vokalia and Consonantia.
+        </p>
+
+        <div class="contact-cards">
+          <div class="contact-card-wrapper">
             <div class="contact-card">
               <div class="contact-icon">
                 <i class="fas fa-map-signs"></i>
@@ -467,7 +483,9 @@
 
               <p>198 West 21th Street, Suite 721 New York NY 10016</p>
             </div>
+          </div>
 
+          <div class="contact-card-wrapper">
             <div class="contact-card">
               <div class="contact-icon">
                 <i class="fas fa-phone-alt"></i>
@@ -475,9 +493,11 @@
 
               <h4>CONTACT NUMBER</h4>
 
-              <p>+1235 2355 80</p>
+              <p>+1235 53888 89</p>
             </div>
+          </div>
 
+          <div class="contact-card-wrapper">
             <div class="contact-card">
               <div class="contact-icon">
                 <i class="fas fa-paper-plane"></i>
@@ -487,7 +507,9 @@
 
               <p>info@yoursite.com</p>
             </div>
+          </div>
 
+          <div class="contact-card-wrapper">
             <div class="contact-card">
               <div class="contact-icon">
                 <i class="fas fa-globe-asia"></i>
@@ -499,153 +521,211 @@
             </div>
           </div>
         </div>
-      </section>
+      </div>
 
       <!-- ================= MAP & FORM ================= -->
-      <section class="contact-form-section">
-        <div class="contact-form-container">
-          <div class="map-container">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3402.4393139314434!2d74.40662527447202!3d31.48460637423037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190976495bbd0f%3A0x3dc545adc69b314f!2sDevsorb!5e0!3m2!1sen!2s!4v1784282669038!5m2!1sen!2s"
-              loading="lazy"
-              allowfullscreen
-              referrerpolicy="strict-origin-when-cross-origin"
-            >
-            </iframe>
-          </div>
+      <div class="contact-form-container">
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3402.4393139314434!2d74.40662527447202!3d31.48460637423037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190976495bbd0f%3A0x3dc545adc69b314f!2sDevsorb!5e0!3m2!1sen!2s!4v1784282669038!5m2!1sen!2s"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin"
+          >
+          </iframe>
+        </div>
 
-          <div class="contact-form">
-            <form>
-              <input type="text" placeholder="Your Name" class="form-input" />
+        <div class="contact-form">
+          <form>
+            <div class="form-group">
+              <input
+                type="email"
+                placeholder="Enter email"
+                class="form-input"
+              />
+            </div>
 
-              <input type="email" placeholder="Your Email" class="form-input" />
+            <div class="form-group">
+              <input
+                type="password"
+                placeholder="Password"
+                class="form-input"
+              />
+            </div>
 
-              <input type="text" placeholder="Subject" class="form-input" />
+            <div class="form-group">
+              <input
+                type="email"
+                placeholder="Enter Email"
+                class="form-input"
+              />
+            </div>
 
+            <div class="form-group last-form-group">
               <textarea
-                rows="7"
+                rows="6"
                 placeholder="Message"
                 class="form-textarea"
               ></textarea>
+            </div>
 
-              <button class="btn-send">Send Message</button>
-            </form>
-          </div>
+            <button class="btn-send">Send Message</button>
+          </form>
         </div>
-      </section>
+      </div>
     </main>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="footer">
-      <div class="footer-container">
-        <div class="footer-column">
-          <h3>Mediplus</h3>
-
-          <p>
-            Far far away, behind the word mountains, far from the countries.
-          </p>
-
-          <div class="social-icons">
-            <a href="#"><i class="fab fa-twitter"></i></a>
-            <a href="#"><i class="fab fa-facebook-f"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
+    <footer class="site-footer">
+      <div class="footer-block">
+        <h5 class="footer-heading">Mediplus</h5>
+        <p class="footer-text">
+          Far far away, behind the world mountains, far from the countries.
+        </p>
+        <div class="footer-social">
+          <div class="footer-social-icon">
+            <i class="fab fa-twitter fa-2x"></i>
+          </div>
+          <div class="footer-social-icon">
+            <i class="fab fa-facebook-f fa-2x"></i>
+          </div>
+          <div class="footer-social-icon">
+            <i class="fab fa-instagram fa-2x"></i>
           </div>
         </div>
-
-        <div class="footer-column">
-          <h3>Departments</h3>
-
-          <ul>
-            <li>
-              <a href="#">Neurology</a>
-            </li>
-            <li>
-              <a href="#">Ophthalmology</a>
-            </li>
-            <li>
-              <a href="#">Nuclear Magnetic</a>
-            </li>
-            <li>
-              <a href="#">Surgical</a>
-            </li>
-            <li>
-              <a href="#">Cardiology</a>
-            </li>
-            <li>
-              <a href="#">Dental</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="footer-column">
-          <h3>Links</h3>
-
-          <ul>
-            <li>
-              <a href="#">Home</a>
-            </li>
-            <li>
-              <a href="#">About</a>
-            </li>
-            <li>
-              <a href="#">Departments</a>
-            </li>
-            <li>
-              <a href="#">Doctors</a>
-            </li>
-            <li>
-              <a href="#">Blog</a>
-            </li>
-            <li>
-              <a href="#">Pricing</a>
-            </li>
-            <li>
-              <a href="#">Contact</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="footer-column">
-          <h3>Services</h3>
-
-          <ul>
-            <li>
-              <a href="#">Emergency Services</a>
-            </li>
-            <li>
-              <a href="#">Qualified Doctors</a>
-            </li>
-            <li>
-              <a href="#">Outdoor Checkup</a>
-            </li>
-            <li>
-              <a href="#">24 Hours Service</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="footer-column">
-          <h3>Have a Question?</h3>
-
-          <ul>
-            <li>
-              <i class="fas fa-map-marker-alt"></i> 203 Fake St. Mountain View,
-              San Francisco, California, USA
-            </li>
-            <li><i class="fas fa-phone-alt"></i> +1235 4568 79</li>
-            <li><i class="fas fa-envelope"></i> info@yourdomain.com</li>
-          </ul>
-        </div>
       </div>
 
-      <div class="footer-bottom">
-        <p>
-          Copyright © 2022 All rights reserved | This template is made with
-          <i class="fas fa-heart"></i>
-          by <span>Colorlib</span>
-        </p>
+      <div class="footer-block">
+        <h5 class="footer-heading">Departments</h5>
+        <ul class="footer-list">
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Neurology</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Ophthalmology</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Nuclear Magnetic</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Surgical</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Cardiology</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Dental</a
+            >
+          </li>
+        </ul>
       </div>
+
+      <div class="footer-block">
+        <h5 class="footer-heading">Links</h5>
+        <ul class="footer-list">
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Home</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> About</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Departments</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Doctors</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Blog</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Pricing</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-block">
+        <h5 class="footer-heading">Services</h5>
+        <ul class="footer-list">
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Emergency Services</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Qualified Doctors</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> Outdoors Checkup</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-long-arrow-alt-right"></i> 24 Hours Services</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-block footer-block--contact">
+        <h5 class="footer-heading">Have a Question?</h5>
+        <ul class="footer-list">
+          <li class="footer-text footer-list-item footer-address">
+            <i class="fas fa-map-marker-alt"></i> 203 Fake St. Mountain View San
+            Fransisco, California, USA
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-phone-alt"></i> +1235 4568 79</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a href="#" class="footer-link"
+              ><i class="fas fa-envelope"></i> info@yourdomain.com</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <p class="footer-copyright">
+        Copyright &#169;2022 All rights reserved | This template is made with
+        <i class="fas fa-heart"></i> by
+        <span class="footer-brand-name">Colorlib</span>
+      </p>
     </footer>
+
+    <!-- ================= JS ================= -->
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         var toggler = document.querySelector(".navbar-toggler");
